@@ -1,0 +1,84 @@
+
+body {
+  background-color: papayawhip;
+}
+
+div {
+     background-color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+}
+
+h2, p {
+  margin: 10px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  border: 1px solid #6a1313;
+  background-color: peru;
+}
+
+ nav ul li {
+float: left;
+font-size: 24px;
+
+}
+
+
+li a {
+  display: block;
+  color: #666666;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover:not(.active) {
+  background-color: #dddddd;
+}
+
+li a.active {
+  background-color: #04AA6D;
+}
+p {
+  font-size: 16px;
+}
+
+header img{
+   width: 100%;
+height: auto;
+}
+
+article section img{
+
+width: 32%;
+height: 500px;
+
+}
+
+article section {
+    width: 80%;
+    background-color: lightblue;
+float: left;
+}
+
+aside{
+width: 20%;
+float: left;
+}
+
+footer div { 
+background-color: lightgreen;
+width: 100%;
+text-align: center;
+float: none;
+}
+
